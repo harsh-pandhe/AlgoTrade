@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="docs/assets/hero_bento.png" alt="AlgoTrade — Systematic NSE Momentum & Falsification Research OS" width="100%" />
+</div>
+
+<div align="center">
 
 # AlgoTrade — Systematic NSE Momentum & F&O Research Platform
 
